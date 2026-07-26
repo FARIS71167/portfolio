@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   COLOR THEMES
+   ------------------------------------------------------------
+   This portfolio's visual idea: an architectural drawing has
+   two classic forms — a printed sheet on warm paper (light
+   mode) and a blueprint negative (dark mode). Edit the RGB
+   triplets below to change the entire site's palette.
+
+   Format is "R G B" (space separated, no commas) so Tailwind
+   can apply opacity via `rgb(var(--x) / <alpha>)`.
+   ============================================================ */
+:root {
+  --color-paper: 242 238 228; /* page background */
+  --color-paper-elevated: 252 251 247; /* cards / raised surfaces */
+  --color-ink: 24 35 56; /* primary text + lines */
+  --color-accent: 190 91 41; /* copper — primary accent */
+  --color-accent-deep: 152 70 31;
+  --color-blueprint: 62 92 130; /* technical blue accent */
+}
+
+.dark {
+  --color-paper: 13 26 46; /* blueprint navy background */
+  --color-paper-elevated: 19 36 61;
+  --color-ink: 232 240 250; /* paper-white ink on blueprint */
+  --color-accent: 232 149 96; /* warm copper glow */
+  --color-accent-deep: 240 175 130;
+  --color-blueprint: 137 181 224; /* cyan blueprint line */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--color-paper));
+  color: rgb(var(--color-ink));
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible keyboard focus ring everywhere */
+:focus-visible {
+  outline: 2px solid rgb(var(--color-accent));
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgb(var(--color-accent) / 0.25);
+}
