@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { profile } from "@/data/profile";
 import Container from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
@@ -16,30 +15,8 @@ export default function About() {
           note="A short introduction before the drawing set — who I am and how I work."
         />
 
-        <div className="grid gap-14 md:grid-cols-[1fr_1.3fr]">
-          <Reveal>
-            <div className="relative aspect-[1/1.05] overflow-hidden border border-dashed border-line-strong bg-paper">
-              {/* Replace /public/images/profile/headshot.jpg with your own photo — this
-                  block will automatically switch to showing it once the file exists. */}
-              <Image
-                src={profile.avatar}
-                alt={profile.name}
-                fill
-                className="object-cover"
-                sizes="(max-width: 768px) 100vw, 420px"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).style.display = "none";
-                }}
-              />
-              <div className="absolute inset-0 flex items-center justify-center p-7 text-center font-mono text-xs leading-relaxed text-ink-faint">
-                ADD PROFESSIONAL HEADSHOT
-                <br />
-                Recommended: square crop, 800×800px
-              </div>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.1}>
+        <Reveal delay={0.1}>
+          <div className="max-w-4xl">
             <p className="text-lg leading-relaxed">{profile.bio}</p>
 
             <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -52,8 +29,8 @@ export default function About() {
                 </div>
               ))}
             </div>
-          </Reveal>
-        </div>
+          </div>
+        </Reveal>
       </Container>
     </section>
   );
