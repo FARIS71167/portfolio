@@ -51,6 +51,13 @@ export default function Hero() {
             >
               Get in touch
             </a>
+                        <a
+              href="/Fares_AlMalki_CV.pdf"
+              download="Fares_AlMalki_CV.pdf"
+              className="inline-flex items-center gap-2 border border-ink px-6 py-3.5 font-mono text-[13px] transition hover:bg-ink hover:text-paper"
+            >
+              Download CV ↓
+            </a>
           </div>
         </motion.div>
 
