@@ -20,10 +20,10 @@ export default function Home() {
       <Navbar />
       <main className="bg-grid bg-[length:64px_64px]">
         <Hero />
-        <About />
-        <Skills />
-        <Experience />
         <Projects />
+        <About />
+        <Experience />
+        <Skills />
         <Education />
         <Certifications />
         <Contact />
