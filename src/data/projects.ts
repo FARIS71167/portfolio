@@ -39,10 +39,10 @@ export const projects: Project[] = [
     outcome:
       "A layout organized around a clear split between shared, open living areas and quieter private zones, giving every resident comfortable, independent living within one connected home.",
     technologies: ["Revit", "AutoCAD", "Lumion"],
-    heroImage: "/images/projects/p1-hero.jpg",
+    heroImage: "/images/projects/p1-detail-a.jpg",
     images: [
       { src: "/images/projects/p1-detail-b.jpg", caption: "Floor plan", tag: "L1" },
-      { src: "/images/projects/p1-detail-a.jpg", caption: "Elevations", tag: "E/S" },
+      
       { src: "/images/projects/p1-detail-c.jpg", caption: "Interior, entry stair", tag: "INT" },
     ],
     results: [
@@ -67,11 +67,11 @@ export const projects: Project[] = [
     outcome:
       "Repeating rectangular windows give the upper floors a simple, modern rhythm, letting daylight reach deep into the office plates while keeping the café's identity firmly at street level.",
     technologies: ["Revit", "AutoCAD", "Lumion"],
-    heroImage: "/images/projects/p2-hero.jpg",
+    heroImage: "/images/projects/p1-hero.jpg",
     images: [
       { src: "/images/projects/p2-detail-b.jpg", caption: "Floor plan", tag: "L1" },
       { src: "/images/projects/p2-detail-c.jpg", caption: "Section A-A", tag: "SEC" },
-      { src: "/images/projects/p2-detail-a.jpg", caption: "Interior, bar & seating", tag: "INT" },
+      { src: "/images/projects/p2-hero.jpg", caption: "Interior, bar & seating", tag: "INT" },
     ],
     results: [
       { label: "Program", value: "Café + offices" },
