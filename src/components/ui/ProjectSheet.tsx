@@ -35,12 +35,12 @@ export default function ProjectSheet({ project, index }: { project: Project; ind
       </Reveal>
 
       <Reveal delay={0.05}>
-        <div className="relative mb-1.5 aspect-[16/9.2] overflow-hidden border border-ink bg-paper-elevated">
+        <div className="relative mb-1.5 aspect-[16/9.2] overflow-hidden border border-ink bg-paper-elevated group">
           <Image
             src={project.heroImage}
             alt={`Exterior render — ${project.title}`}
             fill
-            className="object-cover"
+            className="object-cover transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:scale-[1.04]"
             sizes="(max-width: 1024px) 100vw, 1100px"
           />
         </div>
@@ -116,12 +116,12 @@ export default function ProjectSheet({ project, index }: { project: Project; ind
         <div className="grid gap-3.5 sm:grid-cols-3">
           {project.images.map((img, i) => (
             <div key={img.src} className="border border-line-strong">
-              <div className="relative aspect-[4/3.1] overflow-hidden bg-paper-elevated">
+              <div className="relative aspect-[4/3.1] overflow-hidden bg-paper-elevated group">
                 <Image
                   src={img.src}
                   alt={img.caption}
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 ease-out motion-reduce:transition-none group-hover:scale-[1.04]"
                   sizes="(max-width: 768px) 100vw, 360px"
                 />
               </div>
