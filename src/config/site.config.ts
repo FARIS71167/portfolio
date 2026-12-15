@@ -1,4 +1,4 @@
-/**
+/*
  * ============================================================
  *  SITE CONFIGURATION
  * ------------------------------------------------------------
@@ -25,9 +25,10 @@ export const siteConfig = {
   /** Navigation links shown in the Navbar, in order. `href` must
    *  match a section `id` in `src/app/page.tsx`. */
   navLinks: [
-    { label: "About", href: "#about" },
-    { label: "Skills", href: "#skills" },
     { label: "Work", href: "#projects" },
+    { label: "About", href: "#about" },
+    { label: "Experience", href: "#experience" },
+    { label: "Skills", href: "#skills" },
     { label: "Education", href: "#education" },
     { label: "Contact", href: "#contact" },
   ],
